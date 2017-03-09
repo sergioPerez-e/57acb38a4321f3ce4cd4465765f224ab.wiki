@@ -1,1 +1,0 @@
-Datatable : https://www.primefaces.org/showcase/ui/data/datatable/basic.xhtml
